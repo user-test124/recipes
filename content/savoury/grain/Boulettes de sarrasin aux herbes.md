@@ -1,10 +1,10 @@
-> 
+> Très bon servi avec une sauce tomate type norma
 
 | Portions | Preparation | Dont cuisson |
 | -------- | ----------- | ------------ |
 |          |             |              |
 
-![[]]
+![[polpette_grano_saraceno_alla_norma.jpg|500]]
 ### Ingredients
 - sarrasin, 150g;
 - echalotes;
@@ -22,6 +22,7 @@
 4. Faire frire dans une grande poêle cinq à dix minutes de tout côté. Les boulettes sont bonnes mais assez sèches : prévoir une sauce au yaourt ou à la tomate ou un accompagnement "humide" genre ratatouille.
 
 ### Tricks
+ 
 
 ### History
 
