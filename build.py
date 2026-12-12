@@ -40,11 +40,12 @@ SITE_TITLE = "pesce mignon"
 # Languages of the site's own words (menus, headings, buttons). The recipes
 # themselves stay as written. Visitors switch with the EN / FR / IT buttons;
 # the first visit follows the browser's language.
-LANGUAGES = ["en", "fr", "it"]
+LANGUAGES = ["en", "fr", "it", "de"]
 SITE_TAGLINE = {
     "en": "Recipes from family, friends and travels, written down so they don't get lost.",
     "fr": "Des recettes de famille, d'amis et de voyages, notées pour ne pas les perdre.",
     "it": "Ricette di famiglia, di amici e di viaggi, scritte per non perderle.",
+    "de": "Rezepte von Familie, Freunden und Reisen, aufgeschrieben, damit sie nicht verloren gehen.",
 }
 SITE_URL = "https://user-test124.github.io/recipes"  # public address (share previews, 404 page)
 
@@ -53,31 +54,31 @@ SITE_URL = "https://user-test124.github.io/recipes"  # public address (share pre
 # language until it gets names here. Missing languages also fall back to the
 # folder's own name, so a new folder always shows up, translated or not.
 LABELS: dict[str, dict[str, str]] = {
-    "savoury":      {"en": "Savoury",       "fr": "Salé",              "it": "Salato"},
-    "sweet":        {"en": "Sweet",         "fr": "Sucré",             "it": "Dolce"},
-    "drinks":       {"en": "Drinks",        "fr": "Boissons",          "it": "Bevande"},
-    "fermentation": {"en": "Fermentation",  "fr": "Fermentation",      "it": "Fermentazione"},
-    "aperitivo":    {"en": "Aperitivo",     "fr": "Apéritif",          "it": "Aperitivo"},
-    "baked":        {"en": "Baked",         "fr": "Au four",           "it": "Al forno"},
-    "chicken":      {"en": "Chicken",       "fr": "Poulet",            "it": "Pollo"},
-    "crepe":        {"en": "Crêpes",        "fr": "Crêpes",            "it": "Crêpes"},
-    "dip":          {"en": "Dips",          "fr": "Dips",              "it": "Salse e dip"},
-    "fish":         {"en": "Fish",          "fr": "Poisson",           "it": "Pesce"},
-    "galettes":     {"en": "Galettes",      "fr": "Galettes",          "it": "Gallette"},
-    "grain":        {"en": "Grains",        "fr": "Céréales",          "it": "Cereali"},
-    "pasta":        {"en": "Pasta",         "fr": "Pâtes",             "it": "Pasta"},
-    "rice":         {"en": "Rice",          "fr": "Riz",               "it": "Riso"},
-    "salad":        {"en": "Salads",        "fr": "Salades",           "it": "Insalate"},
-    "sauce":        {"en": "Sauces",        "fr": "Sauces",            "it": "Salse"},
-    "shrimp":       {"en": "Shrimp",        "fr": "Crevettes",         "it": "Gamberi"},
-    "terracotta":   {"en": "Terracotta",    "fr": "Terre cuite",       "it": "Terracotta"},
-    "vegi":         {"en": "Vegetables",    "fr": "Légumes",           "it": "Verdure"},
-    "biscuits":     {"en": "Biscuits",      "fr": "Biscuits",          "it": "Biscotti"},
-    "cakes":        {"en": "Cakes",         "fr": "Gâteaux",           "it": "Torte"},
-    "light":        {"en": "Lighter bakes", "fr": "Desserts légers",   "it": "Dolci leggeri"},
-    "pates":        {"en": "Pastry",        "fr": "Pâtes à tarte",     "it": "Basi per torte"},
-    "pudding":      {"en": "Puddings",      "fr": "Puddings",          "it": "Budini"},
-    "tarte":        {"en": "Tarts",         "fr": "Tartes",            "it": "Crostate"},
+    "savoury":      {"en": "Savoury",       "fr": "Salé",              "it": "Salato", "de": "Herzhaft"},
+    "sweet":        {"en": "Sweet",         "fr": "Sucré",             "it": "Dolce", "de": "Süß"},
+    "drinks":       {"en": "Drinks",        "fr": "Boissons",          "it": "Bevande", "de": "Getränke"},
+    "fermentation": {"en": "Fermentation",  "fr": "Fermentation",      "it": "Fermentazione", "de": "Fermentation"},
+    "aperitivo":    {"en": "Aperitivo",     "fr": "Apéritif",          "it": "Aperitivo", "de": "Aperitif"},
+    "baked":        {"en": "Baked",         "fr": "Au four",           "it": "Al forno", "de": "Aus dem Ofen"},
+    "chicken":      {"en": "Chicken",       "fr": "Poulet",            "it": "Pollo", "de": "Hähnchen"},
+    "crepe":        {"en": "Crêpes",        "fr": "Crêpes",            "it": "Crêpes", "de": "Crêpes"},
+    "dip":          {"en": "Dips",          "fr": "Dips",              "it": "Salse e dip", "de": "Dips"},
+    "fish":         {"en": "Fish",          "fr": "Poisson",           "it": "Pesce", "de": "Fisch"},
+    "galettes":     {"en": "Galettes",      "fr": "Galettes",          "it": "Gallette", "de": "Galettes"},
+    "grain":        {"en": "Grains",        "fr": "Céréales",          "it": "Cereali", "de": "Getreide"},
+    "pasta":        {"en": "Pasta",         "fr": "Pâtes",             "it": "Pasta", "de": "Pasta"},
+    "rice":         {"en": "Rice",          "fr": "Riz",               "it": "Riso", "de": "Reis"},
+    "salad":        {"en": "Salads",        "fr": "Salades",           "it": "Insalate", "de": "Salate"},
+    "sauce":        {"en": "Sauces",        "fr": "Sauces",            "it": "Salse", "de": "Saucen"},
+    "shrimp":       {"en": "Shrimp",        "fr": "Crevettes",         "it": "Gamberi", "de": "Garnelen"},
+    "terracotta":   {"en": "Terracotta",    "fr": "Terre cuite",       "it": "Terracotta", "de": "Terrakotta"},
+    "vegi":         {"en": "Vegetables",    "fr": "Légumes",           "it": "Verdure", "de": "Gemüse"},
+    "biscuits":     {"en": "Biscuits",      "fr": "Biscuits",          "it": "Biscotti", "de": "Kekse"},
+    "cakes":        {"en": "Cakes",         "fr": "Gâteaux",           "it": "Torte", "de": "Kuchen"},
+    "light":        {"en": "Lighter bakes", "fr": "Desserts légers",   "it": "Dolci leggeri", "de": "Leichtes Gebäck"},
+    "pates":        {"en": "Pastry",        "fr": "Pâtes à tarte",     "it": "Basi per torte", "de": "Teige"},
+    "pudding":      {"en": "Puddings",      "fr": "Puddings",          "it": "Budini", "de": "Puddings"},
+    "tarte":        {"en": "Tarts",         "fr": "Tartes",            "it": "Crostate", "de": "Tartes"},
 }
 # Season tags (#spring, #summer, #autumn, #winter) are shown as "Season" on a
 # recipe and feed the "In season" row on the home page. A recipe without one

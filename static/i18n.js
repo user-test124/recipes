@@ -49,6 +49,22 @@
       hint_ingredients: "Tocca un ingrediente quando è pronto.", hint_steps: "Tocca un passaggio quando è fatto.",
       wake_off: "Tieni lo schermo acceso", wake_on: "Lo schermo resta acceso", more: "Altro in {x}",
       nf_title: "Questa pagina non è nel quaderno", nf_text: "Forse la ricetta è stata rinominata.", nf_link: "Vedi tutte le ricette"
+    },
+    de: {
+      season: "Saison", season_spring: "Frühling", season_summer: "Sommer", season_autumn: "Herbst", season_winter: "Winter",
+      all_year: "Ganzjährig", sources: "Quellen", source_one: "Quelle",
+      in_season_spring: "Saisonal im Frühling", in_season_summer: "Saisonal im Sommer",
+      in_season_autumn: "Saisonal im Herbst", in_season_winter: "Saisonal im Winter",
+      skip: "Zum Inhalt springen", footer: "In einfachem Markdown geschrieben, zu Hause gekocht.", language: "Sprache",
+      search_label: "Rezepte suchen", search_ph: "{n} Rezepte oder eine Zutat suchen", categories: "Kategorien",
+      all: "Alle", show_all: "Alle Rezepte anzeigen", latest: "Kürzlich aufgeschrieben", all_recipes: "Alle Rezepte",
+      by_tag: "Nach Schlagwort", empty: "Kein Rezept passt zu „{q}“. Versuch es mit einer einzelnen Zutat, etwa „Feta“ oder „Reis“.",
+      tagged: "Schlagwort #{tag} ({n})", from: "Von {x}", source: "Quelle:", also: "Auch:",
+      makes: "Ergibt", prep: "Vorbereitung", cook: "Garzeit",
+      ingredients: "Zutaten", steps: "Zubereitung", tricks: "Tipps", history: "Die Geschichte",
+      hint_ingredients: "Tippe auf eine Zutat, sobald sie bereitliegt.", hint_steps: "Tippe auf einen Schritt, wenn er erledigt ist.",
+      wake_off: "Bildschirm anlassen", wake_on: "Bildschirm bleibt an", more: "Mehr aus {x}",
+      nf_title: "Diese Seite steht nicht im Notizbuch", nf_text: "Das Rezept wurde vielleicht umbenannt.", nf_link: "Alle Rezepte ansehen"
     }
   };
 
