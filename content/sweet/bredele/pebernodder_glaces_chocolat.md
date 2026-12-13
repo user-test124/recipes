@@ -1,12 +1,12 @@
-# # Pebernødder Glacés au Chocolat
+# Pebernødder Glacés au Chocolat
 
-> [source]([https://www.beaualalouche.com/archives/2016/12/20/34674225.html)
+> [source](https://www.beaualalouche.com/archives/2016/12/20/34674225.html)
 
 | Portions | Preparation | Dont cuisson |
 | -------- | ----------- | ------------ |
 |          |             |              |
 
-![[spritzbredele.jpg]]
+![[pebernodder_glaces_chocolat.jpg|500]]
 
 
 ### Ingredients
@@ -14,7 +14,7 @@
 - 150g de sucre semoule;
 - 100g de beurre ramolli;
 - 2 cuillères à café de gingembre frais râpé;
-- 100g de poudre d’amande;
+- 100g de poudre d’amande (ou noisette ou noix de cajou);
 - 300g de farine de sarrasin;
 - 2 cuillères à soupe de maïzena;
 - 1 cuillère à café de levure chimique;
