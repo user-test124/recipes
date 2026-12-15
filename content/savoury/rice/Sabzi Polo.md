@@ -32,5 +32,4 @@
 
 
 ---
-[[recipe]] [[rice]]
 #persian #spring
