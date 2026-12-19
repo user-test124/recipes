@@ -11,7 +11,7 @@
 
 ### Ingredients
 - 2 œufs;
-- 150g de sucre semoule;
+- 110g de sucre semoule (deja reduit par rapport a la recette originale);
 - 100g de beurre ramolli;
 - 2 cuillères à café de gingembre frais râpé;
 - 100g de poudre d’amande (ou noisette ou noix de cajou);
