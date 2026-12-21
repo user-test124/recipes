@@ -6,17 +6,17 @@
 | 4        | 5 min.      | 0 min.       |
 
 ![[]]
-### Ingredients
+## Ingredients
 - 300g de lait;
 - 500g de yaourt grec;
 - cardamome;
 - 2 mangue (~300g).
-### Steps
+## Method
 1. tout mélanger.
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

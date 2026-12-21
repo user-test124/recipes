@@ -8,9 +8,9 @@
 
 
 
-### Modo 1 ([source](https://www.youtube.com/watch?v=Cq90lUQUCUo&ab_channel=ItaliaSquisita))
+## Modo 1 ([source](https://www.youtube.com/watch?v=Cq90lUQUCUo&ab_channel=ItaliaSquisita))
 
-### Ingredients
+## Ingredients
 
 Impasto:
 - ﻿Acqua: 1L
@@ -22,7 +22,7 @@ Se a casa aggiungere:
 - zucchero: 20g (per la colorazione)
 - olio: 50g
 
-### Steps
+## Method
 Impasto:
 1. In una scatola, mettere 2/3 della farina e il lievito di birra;
 2. Aggiungere acqua salata;
@@ -38,8 +38,8 @@ Cottura:
 13. Cuocere per 5-6 minuti.
   
 
-### Modo 2 ([source](https://www.youtube.com/watch?v=OjsCEJ8CWlg&ab_channel=ProHomeCooks))
-### Ingredients
+## Modo 2 ([source](https://www.youtube.com/watch?v=OjsCEJ8CWlg&ab_channel=ProHomeCooks))
+## Ingredients
 Yeast
 - 200g water
 - 5g honey
@@ -52,7 +52,7 @@ Impasto
 - 20g of salt
 - 200g of 00 flour
 
-### Steps
+## Method
 
 Poolish
 1. Mix yeast ingredients and let sit for 15 min 
@@ -72,7 +72,7 @@ Cottura:
 
 
 
-### Tricks
+## Tricks
 
 Il forno a casa non è abbastanza potente [source](https://www.youtube.com/watch?v=Cq90lUQUCUo&ab_channel=ItaliaSquisita)) =>
 - Zucchero per la colorazione della pizza;
@@ -80,6 +80,6 @@ Il forno a casa non è abbastanza potente [source](https://www.youtube.com/watch
 
 Non mettere il lievito direttamente nell’acqua salata. Il sale assorberebbe l’acqua del lievito e gli enzimi morirebbero. [source](https://www.youtube.com/watch?v=Cq90lUQUCUo&ab_channel=ItaliaSquisita))
 
-### History
+## History
 
 [[italia]]

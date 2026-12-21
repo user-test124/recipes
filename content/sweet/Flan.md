@@ -7,7 +7,7 @@
 
 
 
-### Ingredients
+## Ingredients
 - 3 oeufs;
 - 100g de fécule de maïs;
 - 1L de lait;
@@ -15,7 +15,7 @@
 - 1 gousse de vanille;
 - du zeste de citron.
 
-### Steps
+## Method
 
 **Préparation du levain :**
 
@@ -29,7 +29,7 @@
 
 
 
-### Tricks
-### History
+## Tricks
+## History
 
 #alsace

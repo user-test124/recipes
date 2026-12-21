@@ -7,19 +7,19 @@
 |          |             |              |
 
 ![[borani.jpg]]
-### Ingredients
+## Ingredients
 - chicken
 - beans
 - eggplant
 - spinash
 - 
-### Steps
+## Method
 1. Cuir d'abord a la poêle
 2. Finir la cuisson au four
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

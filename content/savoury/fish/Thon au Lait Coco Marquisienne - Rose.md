@@ -1,6 +1,6 @@
 
 
-### Ingredients
+## Ingredients
 -  filets de thon rouge;
 - citron vert (pas jaune);
 - oignons;
@@ -9,7 +9,7 @@
 - lait de coco;
 - sel;
 
-### Steps
+## Method
 - découper le thon en petits cubes;
 - laisser mijoter dans le jus de citron vert pendant 15 minutes,  le jus doit envelopper tout le poisson;
 - Découper des oignons, les hacher, découper des carottes en julienne, découper des tomate;

@@ -7,7 +7,7 @@
 |          |             |              |
 
 ![[]]
-### Ingredients
+## Ingredients
 - farine;
 - oeufs;
 - courgette;
@@ -15,13 +15,13 @@
 - sel;
 - un peu d'huile d'olive;
 - toppings au choix, chocolat ou olives pour cake salé.
-### Steps
+## Method
 1. 
 
-### Tricks
+## Tricks
 La courgette remplace le beurre en donnant de l'aération et du volume aux gateaux. 
 
-### History
+## History
 
 
 ---

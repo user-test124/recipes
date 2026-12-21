@@ -5,7 +5,7 @@
 
 
 
-### Ingredients
+## Ingredients
 - 180g of ceci;
 - 1 beetroot (if you don’t buy the already cooked one you have to boil them(it takes a while) and when they are done remove the skin);
 - Squeeze of a half of a lemon; 
@@ -16,13 +16,13 @@
 - Olive oil (1-2 spoon).
 
 
-### Steps
+## Method
 
 1. Put everything in a “whatever it is called” and use mixer until it is smooth and creamy
 
 
 
-### Tricks
-### History
+## Tricks
+## History
 
 [[lebanese]] #autumn #winter

@@ -7,19 +7,19 @@
 |          |             |              |
 
 ![[]]
-### Ingredients
+## Ingredients
 - Tomates
 - oeufs
 - onion
 - red pepper
 - feta
 - 
-### Steps
+## Method
 1. 
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

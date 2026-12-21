@@ -7,7 +7,7 @@
 
 ![[kolkata_egg_roll.png]]
 
-### Ingredients
+## Ingredients
 **For the paratha/bread**:   
 - 500g Plain flour;
 - 260g Warm water;
@@ -23,7 +23,7 @@
 - fresh and pickled onions;
 - Chaat masala.
 
-### Steps
+## Method
 
 1. Mix all the ingredients to make the paratha and knead for about 10 minutes until you have a smooth, soft dough. Rest for 10 minutes and roll out as per the video.   
 2. Then cook the paratha with eggs and green chillies.   

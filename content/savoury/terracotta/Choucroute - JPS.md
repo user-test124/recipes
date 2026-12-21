@@ -3,10 +3,10 @@
 | -------- | ----------- | ------------ |
 |          |             |              |
 
-### Ingredients
+## Ingredients
 - 
 
-### Steps
+## Method
 
 1. Retirer le jus qui stagne au dessus du chou, ça se boit éventuellement mais on le veut pas dans la choucroute;
 2. Mettre le chou dans une passoire, le laver une fois, sinon on perd trop le goût, et si on le fait pas, il y a trop d'amertume;
@@ -16,10 +16,10 @@
 6. Retourner le chou deux ou trois fois. Pour cela, sortir la viande, tourner le chou, vérifier la cuisson de la viande. Puis remettre la viande et la couvrir de chou.
 
 
-### Tricks
+## Tricks
 - Pas mélanger le cru et le cuit  
 - Mome: Mettre du vin blanc edelzwicker dans la choucroute
 
-### History
+## History
 
 #alsace #jps #winter

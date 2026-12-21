@@ -7,7 +7,7 @@
 | 10 bretzels | 2h | 15 min |
 
 ![[bretzels.jpg]]
-### Ingredients
+## Ingredients
 
 Pâte:
 - 500 g de farine
@@ -25,7 +25,7 @@ Pour le bain de saumure:
 
 
 
-### Steps
+## Method
 
 Préparation de la pâte:
 1. Faites dissoudre la levure dans le lait et l’eau tièdes. 
@@ -40,8 +40,8 @@ Cuisson:
 8. Enfournez dans un four préchauffé à 220°C pour environ 15 minutes de cuisson, jusqu’à ce que les bretzels soient joliment dorés.
 
 
-### Tricks
+## Tricks
 ![[pliage_bretzels.png]]
-### History
+## History
 
 #alsace

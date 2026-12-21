@@ -9,7 +9,7 @@
 |          |             |              |
 
 ![[garlic_mushroom.jpeg]]
-### Ingredients
+## Ingredients
 - mushroom;
 - butter;
 - oinions;
@@ -17,7 +17,7 @@
 - thyme;
 - garlic;
 - white win (optional)
-### Steps
+## Method
 1. Melt the butter in the pan;
 2. Add oinions;
 3. Add mushrooms and stir;
@@ -26,9 +26,9 @@
 6. Add the garlic;
 7. Finish with pepper and salt.
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

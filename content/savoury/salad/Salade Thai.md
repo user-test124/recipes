@@ -7,7 +7,7 @@
 |          |             |              |
 
 ![[]]
-### Ingredients
+## Ingredients
 - 200g crevettes;
 - 200g pomelo (1/4 de gros pomelo));
 - riz basmati;
@@ -15,7 +15,7 @@
 - peanut butter;
 - 1/2 citron;
 - sesame.
-### Steps
+## Method
 1. Laver le riz et faire cuire à feu doux;
 2. Pendant ce temps, faire sauter les crevettes;
 3. Laisser refroidir un peu puis couper les crevettes en "rondelles";
@@ -24,9 +24,9 @@
 6. Ajouter tous les ingrédient dans un saladier, le riz doit être froid;
 7. Mélanger le tout et ajouter le sésame. 
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

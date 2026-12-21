@@ -9,14 +9,14 @@
 | 6 pers.  |             |              |
 
 ![[]]
-### Ingredients
+## Ingredients
 - 12 tuorli d'uovo;
 - 500g zucchero;
 - 1kg mascarpone;
 - caffè;
 - cacao in polvere;
 - $\sim$ 10 savoiardi.
-### Steps
+## Method
 1. Crema, montare l'uovo col zucchero. Deve montare molto bene. Questo da la cremosità. La consistenza giusta è ottenuta quando la crema si attacha bene al cucchiaio. 
 2. Incorporare e montare il mascarpone insieme alla crema di uova. Si inizia lentamente poi piu veloce. Ci vorrano almeno 3 minuti. Non mischiare troppo senno grassi e liquidi si separarono. La cremosità giusta è consistente ma soffice. 
 3. Per il bagno dei savoiardi, preparare bagna di caffè, solo caffè. 
@@ -29,8 +29,8 @@
 10. Lasciare una notte a riposare in frigo, cosi si ammorbidiscono i savoiardi e prende bene la struttura. 
 11. Aggiungere il cacao prima di mangiarlo.
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 #italia

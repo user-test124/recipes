@@ -5,7 +5,7 @@
 | -------- | ----------- | ------------ |
 |          |             |              |
 
-### Ingredients
+## Ingredients
 - 1 onion - finely sliced;
 - 1/2 tbsp of olive oil;
 - 1/2 tbsp of unsalted butter;
@@ -20,7 +20,7 @@
 - 20g of parmesan - grated;
 - 225g spaghetti.
 
-### Steps
+## Method
 
 1. Heat the butter and olive oil in a large pan, add the onions and cook on a very low heat for 20-30 minutes, stirring regularly. Be supper patient with this process! Once they are caramelised to your liking, remove from the pan and set aside.
 2. Bring a large saucepan of salted water to the boil and cook the spaghetti until al dente. When draining, reserve some pasta water.

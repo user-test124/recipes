@@ -14,6 +14,6 @@
 - Ceci  
 - Concombre
 
-## Steps
+## Method
 
 #healthy #summer

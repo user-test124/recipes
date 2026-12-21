@@ -9,13 +9,13 @@
 ![[|400]]
 
 
-### Ingredients
+## Ingredients
 - 
 
-### Steps
+## Method
 
 1. 
 
-### Tricks
-### History
+## Tricks
+## History
 

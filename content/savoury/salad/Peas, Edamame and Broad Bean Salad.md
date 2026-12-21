@@ -15,7 +15,7 @@
 - 1 tbsp of olive oil 
 - Salt and pepper to taste 
 
-## Steps
+## Method
 
 1. Add the oil to a large pan on a medium heat. 
 2. Once hot add in the sliced onion and cook for around 15 minutes, until it has significantly shrunk in size, brown and well caramelised. 

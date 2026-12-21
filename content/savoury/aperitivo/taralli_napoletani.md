@@ -7,7 +7,7 @@
 |          |             |              |
 
 ![[taralli_napoletani.jpeg]]
-### Ingredients
+## Ingredients
 - 500g farina 00;
 - 200g strutto;
 - 7g pepe;
@@ -17,7 +17,7 @@
 - 10g lievito di birra;
 - 150mL acqua;
 - 50mL vino bianco.
-### Steps
+## Method
 1. In una ciotola, aggiungere l'acqua, vino bianco, lievito di birra e meta dello strutto;
 2. Mescolare per qualche minuto;
 3. Aggiungere tutta la farina e impastare per qualche minuto;
@@ -35,9 +35,9 @@
 16. Infornare una seconda volta, 80° ventilato per 90min;
 17. 
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

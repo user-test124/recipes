@@ -9,7 +9,7 @@
 ![[muhammara.jpg|500]]
 
 
-### Ingredients
+## Ingredients
 - 2 lbs red bell peppers
 - 1 cup walnuts\
 - 1/3 cup olive oil
@@ -29,7 +29,7 @@ GARNISH
 - 2 tbsp walnuts chopped
 - 1 tbsp parsley chopped
 
-### Steps
+## Method
 
 1. Toast the 1 cup + 2 tablespoons for walnuts in a dry skillet over medium heat for 5 minutes. Separate and set aside.
 2. Roasted Peppers: preheat oven to 450°F. Line a rimmed baking sheet with parchment paper and oil the peppers. Place on baking sheet and roast for 40 minutes, or until softened and charred. Turn once during roasting. Remove from oven, place in a bowl and cover with towel and cool for 15 minutes. When cooled, remove and discard the skin, seed and stems. 
@@ -41,7 +41,7 @@ GARNISH
 SERVE
 - Transfer to a shallow serving dish, top with a drizzle of olive oil, reserved 2 tablespoons of toasted walnuts (crush with hands) and parsley. Great with warm pita to scoop or vegetables.
 
-### Tricks
-### History
+## Tricks
+## History
 
 [[lebanese]] #summer #autumn

@@ -9,7 +9,7 @@
 ![[schwowebredele.jpg|400]]
 
 
-### Ingredients
+## Ingredients
 - 250 g de beurre ramolli
 - 250 g de sucre
 - 3 œufs entiers
@@ -20,7 +20,7 @@
 - 1 sachet de sucre vanillé
 - 1 sachet de levure chimique
 - 1 pincée de sel.
-### Steps
+## Method
 
 1. 1Mélangez farine et levure chimique,
 2. Pétrissez ensemble le beurre et le mélange farine-levure, puis ajoutez les œufs entiers, les amandes, la cannelle, le citron et le sucre,
@@ -30,7 +30,7 @@
 6. Avec un pinceau, dorez à l’œuf battu,
 7. Mettez sur une plaque beurrée et farinée ou un tapis de cuisson,
 8. Faites cuire 12 mn à four chaud.
-### Tricks
-### History
+## Tricks
+## History
 
 #alsace #winter #bredele

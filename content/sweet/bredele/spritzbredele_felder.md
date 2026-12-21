@@ -9,7 +9,7 @@
 ![[spritzbredele.jpg]]
 
 
-### Ingredients
+## Ingredients
 - 220 g de beurre mou;
 - 170 g de sucre en poudre;
 - 10 g sucre vanillé;
@@ -19,7 +19,7 @@
 - 1 gousse vanille;
 - 400g de farine;
 - 1 cuillère a café de levure chimique.
-### Steps
+## Method
 
 1. Mélanger le beurre pommade avec le sucre en poudre et le sucre vanillé
 2. Fouetter le tout au robot à l’aide du fouet;
@@ -30,7 +30,7 @@
 7. Puis pousser lentement afin d’obtenir des petits boudins de 10 à 12 centimètres de long en forme de S;
 8. Déposer sur une plaque de cuisson recouverte de papier cuisson;
 9. Mettre au four à 180° 10 à 15 minutes selon les fours
-### Tricks
-### History
+## Tricks
+## History
 
 #alsace #winter #bredele

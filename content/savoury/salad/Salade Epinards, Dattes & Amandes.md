@@ -5,7 +5,7 @@
 
 ![[]]
 
-### Ingredients
+## Ingredients
 - 1 cuil. a soupe de vinaigre de vin blanc;
 - 1/2 oignon rouge moyen, tranché finement;
 - 100 g de dattes medjool dénoyautées, coupées en quatre dans la longueur;
@@ -19,7 +19,7 @@
 - 2 cuil, à soupe de jus de citron;
 - sel.
 
-### Steps
+## Method
 
 1. Avec les mains, mélangez le vinaigre. l'oignon, les dattes et une pincée de sel. 
 2. Laissez mariner 20 min, puis égouttez pour éliminer tout reste éventuel de vinaigre et jetez-le.
@@ -28,7 +28,7 @@
 5. Remuez les feuilles d'épinards et le pain pita dans un saladier.
 6. Incorporez les dattes et l'oignon rouge, le reste d'huile d'olive, le jus de citron et une pincée de sel. Rectifiez l'assaisonnement et servez.
 
-### Tricks
-### History
+## Tricks
+## History
 
 #autumn

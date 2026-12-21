@@ -5,7 +5,7 @@
 |          |             |              |
 
 ![[pizzoccheri-alla-valtellina.webp]]
-### Ingredients
+## Ingredients
 **Pasta**
 -  400g farina di grano saraceno
 - 100g farina 00 più un po’
@@ -20,7 +20,7 @@
 - grana grattugiato
 - sale
 
-### Steps
+## Method
 **Pasta**
 1. In una ciotola, setacciate la farina 00 e quella di grano saraceno; successivamente versate 270 g di acqua, unite un pizzico di sale e cominciate a impastare piano.
 2. Prendete l'impasto ottenuto e trasferitelo su una spianatoia leggermente infarinata. Lavoratelo brevemente con le mani per renderlo omogeneo e compatto.

@@ -5,7 +5,7 @@
 |          |             |              |
 
 ![[hummus_chataigne.jpeg|500]]
-### Ingredients
+## Ingredients
 - ﻿﻿500 g de châtaignes fraîches ou cuites au naturel
 - ﻿﻿4 cuil. à soupe de jus de citron
 - ﻿﻿4 belles cuil. à soupe de tahini
@@ -17,12 +17,12 @@
 - ﻿﻿Des noisettes torréfiées
 - ﻿﻿Sel/poivre
 
-### Steps
+## Method
 1. Si vous avez des châtaignes fraîches, faites-les cuire 30 min dans un grand volume d'eau bouillante salée, laissez-les refroidir et pelez-les.
 2. Dans un blender, mettez les châtaignes cuites, le jus de citron, le tahini, la gousse d'ail, l'huile d'olive, le cumin et l'eau. Mixez et ajoutez un peu d'eau jusqu'à obtenir une consistance lisse et crémeuse.
 3. Étalez le houmous dans une assiette creuse, parsemez le tout de noisettes torréfiées et concassées et de graines.
 
 
-### Tricks
+## Tricks
 
 #autumn #winter

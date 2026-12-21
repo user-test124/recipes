@@ -10,7 +10,7 @@
 ![[kougelhopf.jpg|500]]
 
 
-### Ingredients
+## Ingredients
 - ﻿1 kg de farine (type 45)
 - ﻿﻿150 g de sucre
 - 15 à 20 g de sel fin
@@ -25,7 +25,7 @@
 **⚠ Veillez à ce que tous les ingrédients soient tempérés.**
 
 
-### Steps
+## Method
 
 **Préparation du levain :**
 
@@ -44,7 +44,7 @@ Préparation de la pate : 
 
 
 
-### Tricks
-### History
+## Tricks
+## History
 
 #alsace

@@ -6,7 +6,7 @@
 |          | 20 min      | 15 min       |
 
 ![[farcous.jpg|400]]
-# Ingredients
+## Ingredients
 
 - 2 oeufs;
 - 150 g de feuilles de blettes ou épinards;
@@ -20,7 +20,7 @@
 - sel/poivre.
 
 
-# Steps
+## Method
 
 1. Laver et trier les feuilles de blettes (ou épinards);
 2. Couper au robot coupe pendant 1 minute, les feuilles de blettes, les échalotes, le persil et l'ail;
@@ -29,6 +29,6 @@
 5. Déposer une louche de pâte et laisser cuire 2 minutes de chaque côté.
 
 
-# Trick
+## Tricks
 
 #aveyron #summer #autumn

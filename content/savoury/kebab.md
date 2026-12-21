@@ -5,15 +5,15 @@
 |          |             |              |
 
 ![[|500]]
-### Ingredients
+## Ingredients
 
 
-### Steps
+## Method
 
 
-### Tricks
+## Tricks
 video sur comment faire la viande [source](https://x.com/Robbie_Reasons/status/2132554422219878418)
-### History
+## History
 
 
 ---

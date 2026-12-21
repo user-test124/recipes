@@ -7,7 +7,7 @@
 |          |             |              |
 
 ![[]]
-### Ingredients
+## Ingredients
 - sarrasin;
 - polpa di pomodoro;
 - basilique;
@@ -17,7 +17,7 @@
 - citron;
 - sel;
 - poivre.
-### Steps
+## Method
 1. Faire revenir le poireau dans une poêle;
 2. Quand c'est cuit, ajouter la polpa di pomodoro et l'ail;
 3. Lancer la cuisson du sarrasin, faire bouillir le sarrasin dans une quantité d'eau de 2 fois le volume environ puis quand l'eau bouille, réduire sur feu doux;
@@ -25,9 +25,9 @@
 5. Rallonger la sauce avec un peu de citron;
 6. Servir
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

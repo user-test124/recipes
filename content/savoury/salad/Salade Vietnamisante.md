@@ -27,6 +27,6 @@ DRESSING
 - black gomasio
 - tulsi (basilic sacré)
 
-## Steps
+## Method
 
 #vietnamese #summer

@@ -8,14 +8,14 @@
 
 ![[Screenshot 2024-06-30 at 21.33.14.png|400]]
 
-### Ingredients
+## Ingredients
 - 50g ou 100g de calices de Bissap (en fonction de la qualité de vos calices)
 - 1 litre d'eau
 - 100 à 150 g de sucre
 - 1 botte de menthe
 
 
-### Steps
+## Method
 
 1. Rincer les calices de bissap.
 2. Faire bouillir de 1/2L d'eau puis verser sur le bissap.

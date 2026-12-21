@@ -11,7 +11,7 @@
 ![[]]
 
 
-### Ingredients
+## Ingredients
 - ﻿2 bananes;
 - 1 oeuf ;
 - 35g d'huile;
@@ -23,12 +23,12 @@
 - 2 pincées de sel.
 
 
-### Steps
+## Method
 
 
 
 
-### Tricks
-### History
+## Tricks
+## History
 
 #healthy

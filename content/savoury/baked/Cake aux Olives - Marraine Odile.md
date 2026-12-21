@@ -8,7 +8,7 @@
 
 
 
-### Ingredients
+## Ingredients
 
 **Pate**
 - 3 oeufs;
@@ -22,14 +22,14 @@
 - jambon;
 - fromage.
 
-### Steps
+## Method
 
 - cuire 50 min à 180 °C
 
 
-### Tricks
+## Tricks
 
 
 
-### History
+## History
 

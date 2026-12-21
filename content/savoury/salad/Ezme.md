@@ -10,7 +10,7 @@
 
 ![[ezme_salad.jpg|600]]
 
-### Ingredients
+## Ingredients
 - Tomatoes (use the tastiest tomatoes you can find to get the best result, need to be tasty and juicy. We find heirloom tomatoes and beef tomatoes are the best options but plum tomatoes or Roma tomatoes are great too);
 - Onion;
 - Garlic;
@@ -25,7 +25,7 @@
 - Dried mint (gives a little refreshment and balances the sour and hot flavors in the salad).
 
 
-### Steps
+## Method
 
 **Easy Food Processor Method**
 1. **Prepare the vegetables:** Chop tomatoes, onion, green pepper, and chili pepper into chunks. Grate 2 cloves of garlic. Roughly chop the parsley.
@@ -37,7 +37,7 @@
 2. **Prepare the dressing:** In a small bowl, whisk together lemon juice, pomegranate molasses, olive oil, tomato paste, and pepper paste until smooth. Add in salt, red pepper flakes (pul biber or Aleppo pepper), sumac, and dried mint.
 3. **Mix everything:** Pour the dressing into the bowl with the mashed vegetables and give it a good stir.
 4. **Serve:** Drizzle extra olive oil and pomegranate molasses over the ezme when serving, if desired.
-### Tricks
-### History
+## Tricks
+## History
 
 #turkish #summer

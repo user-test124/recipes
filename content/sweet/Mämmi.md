@@ -9,7 +9,7 @@
 ![[mammi.jpg|500]]
 
 
-### Ingredients
+## Ingredients
 
 - 1.5L eau
 - ½ teaspoon salt
@@ -18,7 +18,7 @@
 - 3 tablespoons orange zest
 - 1 tablespoons dark syrup
 
-### Steps
+## Method
 
 1. Boil the water in a large non-stick pan, and pour in a quarter of the rye flour and a quarter of the malted rye flour.
 2. Mix gently, cover, and let stand.
@@ -32,8 +32,8 @@
 10. Mämmi is eaten sprinkled with sugar and drenched in whole milk or cream.
 
 
-### Tricks
+## Tricks
 Il faut maintenir une temperature de l'eau autour de 60°C pour que la reaction qui créé le sucre à partir du seigle ait lieu [source](https://www.youtube.com/watch?v=TCZi66qKXOM&ab_channel=FinnishYourPlate)
-### History
+## History
 
 #finnish #spring

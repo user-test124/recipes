@@ -11,7 +11,7 @@
 - Lime  
 
 
-## Steps
+## Method
 - Rince well the rice  
 - Cook rice with just enough water for ~10min with the lid  
 - Let the rice sit, add sesame oil and soy sauce, mix gently  

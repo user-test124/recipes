@@ -7,7 +7,7 @@
 |  |  |  |
 
 
-### Ingredients
+## Ingredients
 - ﻿500g de tomates;
 - 50g de câpres;
 - 50g d'olives;
@@ -25,7 +25,7 @@
 - Huile;
 - Sel.
 
-### Steps
+## Method
 
 1. Couper le poulets en morceaux;
 2. Le faire revenir dans l'huile; 
@@ -34,7 +34,7 @@
 5. Laisser mijoter avec le bouillon de poule.
 
 
-### Tricks
-### History
+## Tricks
+## History
 
 #mexican

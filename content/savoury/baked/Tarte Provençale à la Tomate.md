@@ -7,7 +7,7 @@
 |          |             |              |
 
 ![[cook/recipes/fermentation/ressource/tarte_tomate_provencale.jpeg|300]]
-### Ingredients
+## Ingredients
 Pâte:
 	voir [[Pate Sablée Sans Sucre]]
 
@@ -16,7 +16,7 @@ Garniture:
 - Jambon cuit;
 - Tomates de diverses sortes;
 - Plein d'herbes de Provence ou autre.
-### Steps
+## Method
 1. Beurre et chemiser le moule;
 2. Ajouter la pâte sablée;
 3. Faire quelques trous avec une fourchette au fond de la pâte;
@@ -26,9 +26,9 @@ Garniture:
 7. Mettre le mélange sur la tarte;
 8. Enfourner à 180°C pendant 45 minutes.
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

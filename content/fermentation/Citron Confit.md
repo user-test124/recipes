@@ -5,11 +5,11 @@
 |          |             |              |
 
 ![[citron_confit.jpeg|300]]
-### Ingredients
+## Ingredients
 - Petits citrons bios (limonettes de Marrakech par exemple);
 - Gros sel sans additifs;
 - Grains de poivre.
-### Steps
+## Method
 1. Couper les citron en 4 jusqu'à la base mais afin que les 4 quartiers ne se séparent pas;
 2. Verser deux à trois cuillères de gros sel par citron;
 3. Les mettre dans un bocal lavé préalablement et séché avec un chiffon propre ou à l'air libre;
@@ -17,9 +17,9 @@
 5. Le lendemain ils auront rendu plein de jus, presser avec un poids pour que tous les citrons soient dans leur jus;
 6. Fermer et laisser ainsi qq mois.
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

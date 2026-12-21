@@ -7,7 +7,7 @@
 |          |             |              |
 
 ![[]]
-### Ingredients
+## Ingredients
 - 2 large eggplants;
 - 2 medium tomatoes;
 - 6 cloves garlic;
@@ -17,7 +17,7 @@
 - 2 teaspoons paprika;
 - 2 teaspoons comuin;
 - 4 tablespoons olive oil.
-### Steps
+## Method
 1. Trim the stems from the eggplants and cut them in half lengthwise. Arrange the eggplant halves skin side up on a baking sheet lined with aluminum foil and place under the broiler as close to the flame or heating element as possible.
 2. Roast the eggplants for about 20 to 25 minutes, or until the skins are charred and puckered with sections that crumble or crack like burnt paper when pressed. The flesh will be very soft
 3. While the eggplant is roasting, peel, seed, and chop the tomatoes
@@ -28,9 +28,9 @@
 8. If you want to add the optional lemon juice or a very small wedge of lemon, you can do so at this time.
 9. Cook the zaalouk for five to ten minutes to allow the flavors to blend, or longer if you want to reduce the salad to a drier, pastier consistency. Taste and adjust seasoning then remove from the heat.
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

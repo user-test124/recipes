@@ -7,14 +7,14 @@
 |          |             |              |
 
 ![[]]
-### Ingredients
+## Ingredients
 - 
-### Steps
+## Method
 1. 
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

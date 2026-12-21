@@ -5,14 +5,14 @@
 |          |             |              |
 
 
-### Ingredients
+## Ingredients
 - feta;
 - citron;
 - poireaux;
 - poivre;
 - pates.
 
-### Steps
+## Method
 - Faire fondre les poireaux  
 - Mixer les 2/3  
 - Remettre le mix dans la casserole avec le reste de poireaux  

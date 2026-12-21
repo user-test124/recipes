@@ -7,7 +7,7 @@
 |          |             |              |
 
 ![[sabzi_polo.jpeg|500]]
-### Ingredients
+## Ingredients
 - Иasmati Rice
 - Fresh dill;
 - Cilantro;
@@ -16,7 +16,7 @@
 - Romaine lettuce leaves;
 - olive oil or butter;
 - salt.
-### Steps
+## Method
 1. Rinse the rice at least three times with cold water until the water runs clear. This step removes excess starch, ensuring each grain remains separate and fluffy when cooked;
 2. Chop the fresh dill, cilantro, parsley, and chives finely. Combine them in a bowl and set aside.
 3. Bring a large pot of water to a rolling boil. Add 2 teaspoons of kosher salt.
@@ -26,9 +26,9 @@
 7. Cook the rice on medium-high heat for 15 minutes until it steams. Reduce the heat to low, drizzle 4 tablespoons of oil or melted butter over the rice, and continue steaming for another 30 minutes.
 8. Carefully invert the pot onto a serving platter to reveal the golden tahdig. Serve warm with fish, chicken, or any protein of choice.
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

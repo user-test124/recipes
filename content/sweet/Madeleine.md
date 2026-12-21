@@ -6,14 +6,14 @@
 | 20 madeleines | 30 min      | 15 min       |
 
 ![[madeleines.jpg]]
-### Ingredients
+## Ingredients
 - 200g de framboises (ou autre fruit ou rien);
 - 150g de beurre + pour les moules;
 - 180g de farine;
 - (80g de sucre - pas nécessaire);
 - 3 œufs;
 - 1 sachet de levure chimique.
-### Steps
+## Method
 1. Préchauffer le four à 190°;
 2. Faire fondre le beurre;
 3. Dans un saladier, fouetter les œufs avec le sucre. Incorporer le beurre fondu et mélanger. Ajouter la farine et la levure puis mélanger de nouveau jusqu’à obtenir une pâte homogène;

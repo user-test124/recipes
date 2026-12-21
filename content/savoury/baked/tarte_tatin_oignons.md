@@ -5,7 +5,7 @@
 |          |             |              |
 
 ![[tarte_tatin_oignons.jpeg|500]]
-### Ingredients
+## Ingredients
 - ﻿﻿- 5 gros oignons
 - ﻿﻿2 cuil à soupe d'huile d'olive
 - ﻿﻿1 rouleau de pâte feuilletée
@@ -14,7 +14,7 @@
 - ﻿﻿1 burrata
 - ﻿﻿Sel/poivre
 
-### Steps
+## Method
 
 1. Commencez par préchauffer votre four à 200 °C.
 2. ﻿﻿Épluchez et coupez les oignons en rondelles épaisses puis réservez-les.
@@ -25,6 +25,6 @@
 
 
 
-### Tricks
+## Tricks
 
 #autumn #winter

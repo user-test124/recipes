@@ -7,7 +7,7 @@
 |          |             |              |
 
 ![[]]
-### Ingredients
+## Ingredients
 **Pate sablée**
 - 250g de farine;
 - Pincée de sel;
@@ -24,7 +24,7 @@
 - Tomates;
 - Herbes;
 - Huile d'olive.
-### Steps
+## Method
 **Pate sablée**
 1. Mélanger d'abord la farine et le sel dans un robot fraiseur;
 2. Ajouter le beurre et continuer à mélanger dans le robot, mélanger 10 sec;
@@ -42,9 +42,9 @@
 8. Cuire au four à 180C 45 min.
 
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

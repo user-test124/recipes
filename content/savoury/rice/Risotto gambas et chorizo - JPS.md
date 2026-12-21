@@ -5,7 +5,7 @@
 | -------- | ----------- | ------------ |
 | 3-4      | 1h          | 20 min       |
 
-### Ingredients
+## Ingredients
 - ﻿riz spécial risotto (au goût de truffe et avec des morceaux d autres champignons)  
 - oignon;
 - ail;
@@ -18,7 +18,7 @@
 
 
 
-### Steps
+## Method
 
 1. Faire revenir oignons et ail, blanchir sans brunir;
 * Ajouter riz, sans eau ni rien, feu moyen. Faire blanchir le riz;
@@ -30,7 +30,7 @@
 * Faire cuire morceaux fins de chorizo au four pour qu'ils sèchent, où à la poêle si pas trop de temps;
 * Mélanger riz et gambas et chorizo seulement dans l'assiette.
 
-### Tricks
-### History
+## Tricks
+## History
 
 #jps #rice

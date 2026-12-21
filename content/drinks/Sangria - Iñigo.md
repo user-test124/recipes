@@ -6,7 +6,7 @@
 
 
 
-### Ingredients
+## Ingredients
 - 1L de vina (uva garnacha) 
 - zumo de 3 cítricos + sus pieles cortadas  
 - 2 narajans enteras en trozos  
@@ -16,7 +16,7 @@
 - 100 mL de gin
 
 
-### Steps
+## Method
 
 ---
 [[españa]] #summer

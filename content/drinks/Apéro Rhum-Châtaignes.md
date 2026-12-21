@@ -10,12 +10,12 @@
 
 
 
-### Ingredients
+## Ingredients
 
 - Châtaignes
 - Rhum
 
-### Steps
+## Method
 
 1. Châtaignes au four 1h  
 2. Enlever la peau   des châtaignes
@@ -24,7 +24,7 @@
 5. Ajouter rhum
 
 
-### Tricks
-### History
+## Tricks
+## History
 
 #autumn #winter

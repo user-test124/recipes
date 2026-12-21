@@ -7,7 +7,7 @@
 |          |             |              |
 
 
-### Ingredients
+## Ingredients
 - 300g saumon;
 - 700g de pommes de terre;
 - 30/40cL de lait;
@@ -20,7 +20,7 @@
 - chapelure;
 - poivre;
 - sel.
-### Steps
+## Method
 1. Faire tremper le pavé de saumon dans le lait avec le persil, la ciboulette, l'aneth et un peu de sel;
 2. Pendant ce temps, cuire les pommes de terre dans l'eau;
 3. Eplucher et écraser les pommes de terre en purée;
@@ -34,10 +34,10 @@
 11. Mettre la brandade dans un recipient et saupoudrer de chapelure;
 12. Enfourner environ 20 minutes.
 
-### Tricks
+## Tricks
 
 
-### History
+## History
 
 
 ---

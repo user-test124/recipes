@@ -6,9 +6,9 @@
 
 
 
-### Ingredients
+## Ingredients
 
-### Steps
+## Method
 
 1. Cuire pomme de terre en robe des champs;
 2. Mettre au frais;

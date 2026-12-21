@@ -7,7 +7,7 @@
 |          |             |              |
 
 ![[]]
-### Ingredients
+## Ingredients
 - Feta;
 - Mangue;
 - Menthe;
@@ -16,12 +16,12 @@
 - Sel;
 - Poivre;
 - Huile d'olive.
-### Steps
+## Method
 1. 
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---

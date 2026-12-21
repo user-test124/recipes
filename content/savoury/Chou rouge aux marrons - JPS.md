@@ -10,7 +10,7 @@
 ![[chou_rouge_marrons.png]]
 
 
-### Ingredients
+## Ingredients
 - ﻿1 chou rouge
 - 1 oignon
 - 1 pomme 
@@ -20,7 +20,7 @@
 - cannelle
 - gingembre
 
-### Steps
+## Method
 
 1. Couper le chou rouge en deux, enlever le trognon puis en couper de fines lamelles
 2. Faire blondir un oignon dans de la graisse d'oie ou huile de tournesol (pas olive car trop gouteux). 
@@ -33,7 +33,7 @@
 9. A la toute fin, mélanger deux càs de farine dans un peu de vin rouge pour lier la sauce et ajouter au chou. Remuer. 
 10. Saler et poivrer. Ajouter de la cannelle, du piment pour du peps, même un peu de gingembre.
 
-### Tricks
-### History
+## Tricks
+## History
 
 #alsace #jps #autumn #winter

@@ -4,7 +4,7 @@
 | -------------------------- | ----------- | ------------ |
 | Pour un moule de diam 26cm |             |              |
 
-### Ingredients
+## Ingredients
 Pâte:
 * Ingrédients pour la pâte:  
 - 200g de farine  
@@ -23,7 +23,7 @@ Préparation fromagère:
 - 250ml de lait  
 - 1 paquet de Käsehilfe ou de pudding  
 
-### Steps
+## Method
 - Préchaufer le four a 170° chalaur en haut et en -bas, 150° si chaleur tournante  
   
 Pâte:  
@@ -45,7 +45,7 @@ Préparation fromagère:
 - Apres ce délai, éteindre le four et laisser le gateau 10min dans le four fermé  
 - Sortir le gateau et ouvrir le côté du moule sans oter le gateau. Faire refroidir à l'envers sur une grille  
 
-### Tricks
+## Tricks
 * il est possible de rajouter 100g de raisins de Corinthe dans la préparation fromagère
 
 #german

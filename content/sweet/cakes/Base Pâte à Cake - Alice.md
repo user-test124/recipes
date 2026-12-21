@@ -5,7 +5,7 @@
 |          |             |              |
 
 ![[]]
-### Ingredients
+## Ingredients
 - 3 œufs;
 - 1/2 verre de lait;
 - 1/2 verre d’huile;
@@ -13,10 +13,10 @@
 - 1,5 verre de farine.
   
 
-### Steps
+## Method
 1. 50 min à 180C
 
-### Tricks
+## Tricks
 On peut rajouter ce qu'on veut dans le cake, des légumes pré-cuits à la vapeur, etc.
 
 

@@ -6,7 +6,7 @@
 
 
 ![[]]
-### Ingredients
+## Ingredients
 - 6 feuilles de blettes;
 - 1 oignon;
 - 2 gousses d'ail;
@@ -18,7 +18,7 @@
 - sel;
 - poivre;
 - huile d'olive.
-### Steps
+## Method
 1. Commencer par nettoyer les verts de blettes, éplucher ail et oignon.
 2. Mettre les verts de blettes, l'oignon, les gousses d'ail et le persil dans votre mixeur.
 3. Mélanger avec la chair à saucisse.
@@ -33,9 +33,9 @@
 7. Faire chauffer de l'huile dans une poêle et faire cuire vos farçous quelques minutes.  Ils doivent être bien dorés.  
 
 
-### Tricks
+## Tricks
 
-### History
+## History
 
 
 ---
