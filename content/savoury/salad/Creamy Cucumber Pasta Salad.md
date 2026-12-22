@@ -8,7 +8,7 @@
 | -------- | ----------- | ------------ |
 |          |             |              |
 
-![[]]
+![[creamy_cucumber_pasta_salad.jpg|500]]
 
 ## Ingredients
 - 1 long english cucumber

@@ -1,4 +1,9 @@
 
+
+# Salade Chou Rouge et Carottes
+
+
+![[salade_chou_rouge_carrotte.jpg|600]]
 ## Ingredients
 - Round rice  
 - Sesame oil  

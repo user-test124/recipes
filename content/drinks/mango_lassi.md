@@ -1,3 +1,4 @@
+# Mango Lassi
 
 > 
 
@@ -5,7 +6,7 @@
 | -------- | ----------- | ------------ |
 | 4        | 5 min.      | 0 min.       |
 
-![[]]
+![[mango_lassi.jpg]]]
 ## Ingredients
 - 300g de lait;
 - 500g de yaourt grec;

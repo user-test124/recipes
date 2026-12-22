@@ -1,9 +1,11 @@
 
+# Salade Epinards, Dattes & Amandes
+
 | Portions | Preparation | Dont cuisson |
 | -------- | ----------- | ------------ |
 | 4 pers.  |             |              |
 
-![[]]
+![[salade_epinard.jpg]]
 
 ## Ingredients
 - 1 cuil. a soupe de vinaigre de vin blanc;
