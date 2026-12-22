@@ -1,4 +1,4 @@
-
+# Zaalouk
 
 > 
 
@@ -6,7 +6,7 @@
 | -------- | ----------- | ------------ |
 |          |             |              |
 
-![[]]
+![[zaalouk.jpg]]
 ## Ingredients
 - 2 large eggplants;
 - 2 medium tomatoes;
