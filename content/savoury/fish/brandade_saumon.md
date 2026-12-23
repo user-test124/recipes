@@ -6,6 +6,7 @@
 | -------- | ----------- | ------------ |
 |          |             |              |
 
+![[brandade_saumon.jpg]]
 
 ## Ingredients
 - 300g saumon;

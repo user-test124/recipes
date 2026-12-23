@@ -4,7 +4,7 @@
 | Portions                   | Preparation | Dont cuisson |
 | -------------------------- | ----------- | ------------ |
 | Pour un moule de diam 26cm |             |              |
-
+![[kasekuchen.jpg|600]]
 ## Ingredients
 Pâte:
 * Ingrédients pour la pâte:  

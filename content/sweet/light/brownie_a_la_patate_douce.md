@@ -7,7 +7,7 @@
 | -------- | ----------- | ------------ |
 |          |             |              |
 
-![[]]
+![[brownie_patate_douce.jpg]]
 ## Ingredients
 - 130 g de patate douce cuite au four;
 - 12 cL de lait;

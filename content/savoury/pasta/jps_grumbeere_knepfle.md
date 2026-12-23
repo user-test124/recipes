@@ -1,11 +1,11 @@
-# JPS - Gumbere knepfle
+# JPS - Grumbeere Knepfle
 
 | Portions | Preparation | Dont cuisson |
 | -------- | ----------- | ------------ |
 |          |             |              |
 
 
-
+![[grumbeereknepfle.jpeg]]
 ## Ingredients
 
 ## Method

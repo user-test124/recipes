@@ -8,7 +8,7 @@
 |  |  |  |
 
 
-![[Screenshot 2024-06-30 at 21.33.14.png|400]]
+![[bissap.jpeg]]
 
 ## Ingredients
 - 50g ou 100g de calices de Bissap (en fonction de la qualité de vos calices)
