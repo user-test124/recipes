@@ -57,6 +57,17 @@ button { font: inherit; color: inherit; }
   margin: 0;
   text-wrap: balance;
 }
+/* Linocut-style sardine standing to the left of the title */
+.masthead { --fish-w: clamp(36px, 6.6vw, 74px); }
+.masthead .masthead-inner { padding-left: calc(var(--gap) + var(--fish-w) + clamp(0.6rem, 2vw, 1.8rem)); }
+.masthead-fish {
+  position: absolute; left: var(--gap); top: 50%; transform: translateY(-50%);
+  width: var(--fish-w); height: auto; fill: var(--cobalt);
+}
+.masthead-fish .outline { fill: var(--stone); stroke: var(--cobalt); stroke-width: 4; }
+.masthead-fish .line { fill: none; stroke: var(--cobalt); stroke-width: 3.2; stroke-linecap: round; }
+.masthead-fish .cut { fill: none; stroke: var(--stone); stroke-width: 2.6; stroke-linecap: round; }
+.masthead-fish .glint { fill: var(--stone); }
 .masthead-lower { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 2rem; margin-top: 1.4rem; }
 .masthead-tagline {
   font-size: var(--step-1);
