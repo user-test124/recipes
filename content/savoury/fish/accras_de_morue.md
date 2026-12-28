@@ -6,7 +6,7 @@
 | ---------------- | ----------- | ------------ |
 | 10 petits accras | 20 min      | 10 min       |
 
-![[accras-au-four.jpg|500]]
+![[accras_au_four.jpg|500]]
 ## Ingredients
 - 100 gramme(s) farine
 - 1/2 cuillère(s) à café cc de sel

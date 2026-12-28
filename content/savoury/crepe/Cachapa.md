@@ -6,7 +6,7 @@
 | -------- | ----------- | ------------ |
 |          |             |              |
 
-![[cachapa.jpg.webp]]
+![[cachapa.webp]]
 
 ## Ingredients
 ### Pancake

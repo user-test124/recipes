@@ -4,7 +4,7 @@
 | -------- | ----------- | ------------ |
 |          |             |              |
 
-![[pizzoccheri-alla-valtellina.webp]]
+![[pizzoccheri_alla_valtellina.webp]]
 ## Ingredients
 **Pasta**
 -  400g farina di grano saraceno

@@ -4,7 +4,7 @@
 | -------- | ----------- | ------------ |
 | 4        | 40 min      | 20 min       |
 
-![[Pasted image 20240228231258.png]]
+![[pasted_image_20240228231258.png]]
 
 ## Ingredients
 - 1 sac de choux de Bruxelles surgelés de 750 g

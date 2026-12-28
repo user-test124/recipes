@@ -6,7 +6,7 @@
 
 
 
-![[D98FF26D-8516-4665-ABE0-CA5A8C3E4712_1_105_c.jpeg|500]]
+![[d98ff26d_8516_4665_abe0_ca5a8c3e4712_1_105_c.jpeg|500]]
 
 
 ## Ingredients
