@@ -1,3 +1,5 @@
+# Brunsli bale
+
  # Brunsli Bâle
 
 > [source](https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201112_34/brunsli-bruns-de-bale/)
